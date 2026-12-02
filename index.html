@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ═══ تنظیم تم پیش از رندر (بدون فلش) ═══ -->
+<script>
+(function(){try{var t=localStorage.getItem('intellsoft-merger-theme');
+if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
+
+<!-- ═══ سئو ═══ -->
+<title>ادغام آنلاین فایل‌های CSV، اکسل و متنی — رایگان و بدون آپلود | اینتل‌سافت</title>
+<meta name="description" content="ابزار رایگان ادغام و ترکیب فایل‌های CSV، Excel (xlsx) و TXT прямо در مرورگر؛ پشتیبانی کامل از فارسی و لاتین، سه روش Merge، خروجی CSV/Excel/JSON — بدون ارسال فایل به سرور.">
+<meta name="keywords" content="ادغام فایل csv, ترکیب فایل اکسل, merge آنلاین, ادغام فایل متنی, ترکیب چند فایل csv, merge excel online">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="IntellSoft">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f6fb">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1220">
+<!-- ⚠️ آدرس نهایی همین صفحه را در canonical و og:url و url های JSON-LD قرار دهید -->
+<link rel="canonical" href="https://intellsoft.ir/tools/file-merger/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="اینتل‌سافت">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:title" content="ادغام آنلاین فایل‌های CSV، اکسل و متنی — رایگان">
+<meta property="og:description" content="چند فایل CSV، Excel یا TXT را در مرورگر خود ادغام کنید؛ فارسی و لاتین، خروجی CSV/Excel/JSON، بدون آپلود به سرور.">
+<meta property="og:url" content="https://intellsoft.ir/tools/file-merger/">
+<!-- در صورت داشتن تصویر معرفی 1200×630، خط زیر را از کامنت خارج کنید:
+<meta property="og:image" content="https://intellsoft.ir/tools/file-merger/og.png">
+-->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ادغام آنلاین فایل‌های CSV، اکسل و متنی">
+<meta name="twitter:description" content="ادغام رایگان فایل‌ها در مرورگر؛ پشتیبانی فارسی و لاتین، بدون ارسال فایل به سرور.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Cpath d='M12 20h12l16 24h12M12 44h12l6-9M44 36l8 8-8 8' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"ادغام‌گر آنلاین فایل‌ها","url":"https://intellsoft.ir/tools/file-merger/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"fa","description":"ادغام و ترکیب فایل‌های CSV، Excel (xlsx) و TXT در مرورگر با پشتیبانی کامل فارسی و لاتین؛ بدون ارسال فایل به سرور.","offers":{"@type":"Offer","price":"0","priceCurrency":"IRR"},"publisher":{"@type":"Organization","name":"اینتل‌سافت","url":"https://intellsoft.ir"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"خانه","item":"https://intellsoft.ir/"},{"@type":"ListItem","position":2,"name":"ابزارها","item":"https://intellsoft.ir/tools/"},{"@type":"ListItem","position":3,"name":"ادغام آنلاین فایل‌ها","item":"https://intellsoft.ir/tools/file-merger/"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"آیا فایل‌های من به سرور ارسال می‌شوند؟","acceptedAnswer":{"@type":"Answer","text":"خیر. تمام پردازش‌ها صددرصد در مرورگر خود شما انجام می‌شود و هیچ فایلی به هیچ سروری ارسال نمی‌گردد؛ حتی پس از بارگذاری صفحه می‌توانید اینترنت را قطع کنید."}},
+{"@type":"Question","name":"چه فرمت‌هایی پشتیبانی می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"فایل‌های CSV، TSV، TXT و Excel (xlsx). فرمت قدیمی xls پشتیبانی نمی‌شود و باید ابتدا به xlsx یا CSV تبدیل شود. خروجی نیز CSV، Excel، TXT و JSON است."}},
+{"@type":"Question","name":"تفاوت روش‌های ادغام چیست؟","acceptedAnswer":{"@type":"Answer","text":"زیرهم‌گذاری هوشمند، ستون‌های هم‌نام را در فایل‌های مختلف تشخیص داده و ردیف‌ها را زیر هم می‌چیند. زیرهم‌گذاری ساده فقط موقعیت ستون‌ها را ملاک قرار می‌دهد. ادغام بر اساس ستون کلید (Join) ردیف‌های دارای کلید مشترک را در یک ردیف ترکیب می‌کند."}},
+{"@type":"Question","name":"آیا از زبان فارسی پشتیبانی می‌شود؟","acceptedAnswer":{"@type":"Answer","text":"بله. انکودینگ‌های UTF-8، UTF-16 و Windows-1256 شناسایی می‌شوند، متن فارسی و لاتین به‌صورت همزمان و با جهت صحیح نمایش داده می‌شود و گزینه BOM باعث نمایش صحیح فارسی در اکسل می‌گردد."}},
+{"@type":"Question","name":"محدودیت حجم فایل چقدر است؟","acceptedAnswer":{"@type":"Answer","text":"محدودیت سروری وجود ندارد چون پردازش محلی است؛ سقف واقعی، حافظه دستگاه شماست. فایل‌های چند ده مگابایتی معمولاً بدون مشکل پردازش می‌شوند."}},
+{"@type":"Question","name":"آیا استفاده از این ابزار رایگان است؟","acceptedAnswer":{"@type":"Answer","text":"بله، کاملاً رایگان، بدون ثبت‌نام و بدون محدودیت تعداد فایل یا ردیف."}}]}
+</script>
+
+<style>
+/* ═══════════ متغیرها و تم‌ها ═══════════ */
+:root{
+  --bg:#f4f6fb; --surface:#ffffff; --surface2:#eef1f8; --text:#101828; --muted:#5b6472;
+  --border:#dfe4ee; --primary:#4f46e5; --primary-2:#4338ca; --primary-soft:#eef0ff;
+  --on-primary:#ffffff; --danger:#c81e1e; --danger-soft:#fdecec; --ok:#067647; --ok-soft:#e7f6ef;
+  --warn:#b45309; --warn-soft:#fdf3e3; --ring:rgba(79,70,229,.35); --shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px -12px rgba(16,24,40,.12);
+  --radius:16px; color-scheme:light;
+}
+[data-theme="dark"]{
+  --bg:#0b1220; --surface:#111a2e; --surface2:#182238; --text:#e7ecf5; --muted:#9aa6bb;
+  --border:#25314b; --primary:#8b93ff; --primary-2:#a5abff; --primary-soft:#1c2547;
+  --on-primary:#0b1220; --danger:#f97066; --danger-soft:#3a1d22; --ok:#47cd89; --ok-soft:#12312a;
+  --warn:#fdb022; --warn-soft:#3a2c14; --ring:rgba(139,147,255,.4); --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px -12px rgba(0,0,0,.5);
+  color-scheme:dark;
+}
+/* ═══════════ پایه ═══════════ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Sans Arabic","Helvetica Neue",Arial,sans-serif;
+  font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+::selection{background:var(--primary);color:var(--on-primary)}
+h1,h2,h3{line-height:1.4;margin:0 0 .5rem}
+p{margin:0 0 .75rem}
+a{color:var(--primary)}
+.container{max-width:1080px;margin-inline:auto;padding-inline:clamp(14px,4vw,28px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip-link{position:absolute;top:-48px;right:12px;background:var(--primary);color:var(--on-primary);padding:8px 16px;border-radius:10px;z-index:100;transition:top .2s}
+.skip-link:focus{top:12px}
+:focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:8px}
+.ic{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+.ltr{direction:ltr;unicode-bidi:embed}
+/* ═══════════ هدر ═══════════ */
+.site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.header-in{display:flex;align-items:center;gap:12px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;color:var(--text);text-decoration:none}
+.brand-logo{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--primary),#9333ea);display:grid;place-items:center;color:#fff}
+.brand small{display:block;font-weight:500;font-size:.72rem;color:var(--muted)}
+.header-in .spacer{flex:1}
+.icon-btn{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;transition:.2s}
+.icon-btn:hover{background:var(--surface2);border-color:var(--primary)}
+[data-theme="light"] .only-dark{display:none}
+[data-theme="dark"] .only-light{display:none}
+/* ═══════════ هیرو ═══════════ */
+.hero{padding-block:clamp(26px,5vw,52px) 8px;text-align:center}
+.hero h1{font-size:clamp(1.45rem,3.6vw,2.3rem);font-weight:800}
+.hero h1 .grad{background:linear-gradient(90deg,var(--primary),#c026d3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{max-width:720px;margin-inline:auto;color:var(--muted);font-size:clamp(.92rem,2vw,1.05rem)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;padding:5px 12px;border-radius:999px;background:var(--primary-soft);color:var(--primary);border:1px solid var(--border)}
+/* ═══════════ کارت‌ها ═══════════ */
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:clamp(16px,3vw,26px);margin-block:18px}
+.card-head{display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+.card-head h2{font-size:1.12rem;margin:0}
+.step-num{width:30px;height:30px;flex:none;border-radius:9px;background:var(--primary);color:var(--on-primary);display:grid;place-items:center;font-weight:800;font-size:.9rem}
+.card-head .hint{color:var(--muted);font-size:.8rem;margin-inline-start:auto}
+/* ═══════════ دکمه‌ها ═══════════ */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;border:1px solid var(--border);
+  background:var(--surface);color:var(--text);font:inherit;font-weight:600;padding:10px 18px;cursor:pointer;transition:.18s;text-decoration:none}
+.btn:hover{background:var(--surface2)}
+.btn-primary{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+.btn-primary:hover{background:var(--primary-2);border-color:var(--primary-2)}
+.btn-lg{padding:13px 26px;font-size:1.02rem;width:100%}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn-ghost-danger{color:var(--danger);border-color:transparent;background:transparent}
+.btn-ghost-danger:hover{background:var(--danger-soft)}
+/* ═══════════.dropzone ═══════════ */
+.dropzone{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;padding:clamp(24px,5vw,44px) 16px;
+  border:2px dashed var(--border);border-radius:var(--radius);background:var(--surface2);color:var(--text);
+  font:inherit;cursor:pointer;transition:.2s;text-align:center}
+.dropzone .ic{width:40px;height:40px;color:var(--primary)}
+.dropzone strong{font-size:1.02rem}
+.dropzone span{color:var(--muted);font-size:.83rem}
+.dropzone:hover,.dropzone.drag{border-color:var(--primary);background:var(--primary-soft)}
+.dropzone.drag{transform:scale(1.01)}
+/* ═══════════ لیست فایل‌ها ═══════════ */
+.file-list{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.file-item{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--surface2)}
+.file-item .f-ic{width:36px;height:36px;flex:none;border-radius:9px;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary)}
+.file-item .f-body{min-width:0;flex:1}
+.file-item .f-name{display:block;font-weight:600;font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.file-item .f-meta{font-size:.76rem;color:var(--muted)}
+.file-item.err{border-color:var(--danger)}
+.file-item.err .f-meta{color:var(--danger)}
+.file-item .f-actions{display:flex;gap:4px}
+.mini-btn{width:32px;height:32px;border-radius:9px;border:1px solid var(--border);background:var(--surface);color:var(--muted);display:grid;place-items:center;cursor:pointer;transition:.15s}
+.mini-btn:hover{color:var(--primary);border-color:var(--primary)}
+.mini-btn.del:hover{color:var(--danger);border-color:var(--danger)}
+.mini-btn:disabled{opacity:.3;cursor:default}
+.mini-btn .ic{width:15px;height:15px}
+.spin{width:16px;height:16px;border:2px solid var(--border);border-top-color:var(--primary);border-radius:50%;animation:sp 1s linear infinite;display:inline-block;vertical-align:-3px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.privacy-note{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:.8rem;color:var(--ok);background:var(--ok-soft);border:1px solid var(--border);padding:8px 12px;border-radius:10px}
+/* ═══════════ فرم تنظیمات ═══════════ */
+.settings-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px 18px}
+.field label{display:block;font-size:.84rem;font-weight:600;margin-bottom:5px}
+.field .desc{font-size:.73rem;color:var(--muted);margin-top:4px}
+select,input[type=text]{width:100%;font:inherit;font-size:.9rem;padding:9px 12px;border-radius:11px;border:1px solid var(--border);background:var(--surface2);color:var(--text);transition:.15s}
+select:hover,select:focus{border-color:var(--primary)}
+.checks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;padding-top:14px;border-top:1px dashed var(--border)}
+.check{display:flex;align-items:center;gap:8px;font-size:.86rem;cursor:pointer;user-select:none}
+.check input{width:18px;height:18px;accent-color:var(--primary);cursor:pointer}
+.merge-row{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+.merge-hint{text-align:center;font-size:.8rem;color:var(--muted)}
+/* ═══════════ نتیجه ═══════════ */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chip{font-size:.8rem;padding:6px 13px;border-radius:999px;background:var(--surface2);border:1px solid var(--border)}
+.chip b{color:var(--primary)}
+.warn-box{background:var(--warn-soft);color:var(--warn);border:1px solid var(--border);border-radius:10px;padding:9px 13px;font-size:.82rem;margin-bottom:12px}
+.warn-box ul{margin:4px 0 0;padding-inline-start:18px}
+.preview-wrap{overflow:auto;max-height:430px;border:1px solid var(--border);border-radius:12px;background:var(--surface)}
+table.preview{border-collapse:collapse;width:100%;font-size:.84rem}
+.preview th,.preview td{border-bottom:1px solid var(--border);padding:8px 12px;text-align:start;white-space:nowrap;max-width:320px;overflow:hidden;text-overflow:ellipsis}
+.preview thead th{position:sticky;top:0;background:var(--surface2);font-weight:700;z-index:2;border-bottom:2px solid var(--primary)}
+.preview tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface2) 45%,transparent)}
+.preview tbody tr:hover{background:var(--primary-soft)}
+.preview .rownum{color:var(--muted);font-size:.72rem;background:var(--surface2);position:sticky;right:0}
+.preview-note{font-size:.78rem;color:var(--muted);margin-top:8px}
+.result-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+.out-name{font-size:.78rem;color:var(--muted);background:var(--surface2);border:1px solid var(--border);padding:5px 10px;border-radius:8px}
+/* ═══════════ بخش‌های محتوا ═══════════ */
+.section-title{text-align:center;font-size:clamp(1.15rem,2.6vw,1.5rem);margin-top:clamp(30px,6vw,54px)}
+.section-sub{text-align:center;color:var(--muted);font-size:.9rem;max-width:640px;margin:0 auto 20px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.mini-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.mini-card .ic{width:26px;height:26px;color:var(--primary);margin-bottom:8px}
+.mini-card h3{font-size:.98rem}
+.mini-card p{font-size:.83rem;color:var(--muted);margin:0}
+.faq{max-width:760px;margin-inline:auto}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:13px;margin-bottom:10px;overflow:hidden}
+.faq summary{cursor:pointer;padding:14px 18px;font-weight:600;font-size:.93rem;list-style:none;display:flex;align-items:center;gap:10px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋";color:var(--primary);font-weight:800;transition:.2s}
+.faq details[open] summary::before{transform:rotate(45deg)}
+.faq details p{padding:0 18px 14px;margin:0;color:var(--muted);font-size:.87rem}
+/* ═══════════ فوتر ═══════════ */
+.site-footer{margin-top:clamp(36px,7vw,64px);border-top:1px solid var(--border);background:var(--surface);padding:26px 0 30px;text-align:center}
+.site-footer .power{font-size:.92rem}
+.site-footer .power a{font-weight:800;text-decoration:none}
+.site-footer .power a:hover{text-decoration:underline}
+.site-footer .copy{font-size:.76rem;color:var(--muted);margin-top:6px}
+/* ═══════════ توست ═══════════ */
+.toast{position:fixed;bottom:18px;right:50%;transform:translate(50%,120%);background:var(--text);color:var(--bg);
+  padding:11px 20px;border-radius:12px;font-size:.87rem;z-index:200;transition:transform .3s;max-width:92vw;box-shadow:var(--shadow)}
+.toast.show{transform:translate(50%,0)}
+.toast.error{background:var(--danger);color:#fff}
+.toast.ok{background:var(--ok);color:#fff}
+/* ═══════════ ریسپانسیو ═══════════ */
+@media (max-width:640px){
+  .brand small{display:none}
+  .card-head .hint{width:100%;margin-inline-start:40px}
+  .preview-wrap{max-height:320px}
+  .result-actions .btn{flex:1}
+  .file-item .f-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#tool">پرش به ابزار</a>
+
+<!-- ═══ اسپرایت آیکون‌ها (کاملاً داخلی) ═══ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-merge" viewBox="0 0 24 24"><path d="M3 6h4.5l7 12H21M3 18h4.5l2.3-4M18 15l3 3-3 3"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m0 0L8 8m4-4l4 4"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m6-6-6 6-6-6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12m-6-6 6 6 6-6M4 20h16"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M14 2v6h6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12l5 5L20 7"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="container header-in">
+    <span class="brand">
+      <span class="brand-logo"><svg class="ic" aria-hidden="true"><use href="#i-merge"/></svg></span>
+      <span>ادغام‌گر فایل‌ها<small>ابزار آنلاین رایگان اینتل‌سافت</small></span>
+    </span>
+    <span class="spacer"></span>
+    <button id="themeToggle" class="icon-btn" type="button" aria-label="تغییر تم روشن/تاریک">
+      <svg class="ic only-light" aria-hidden="true"><use href="#i-moon"/></svg>
+      <svg class="ic only-dark" aria-hidden="true"><use href="#i-sun"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="container">
+  <!-- ═══ هیرو ═══ -->
+  <section class="hero">
+    <h1>ادغام آنلاین فایل‌های <span class="grad">CSV، اکسل و متنی</span></h1>
+    <p class="lead">چند فایل CSV، Excel (xlsx) یا TXT را اضافه کنید و در چند ثانیه آن‌ها را ترکیب (Merge) کنید؛ با پشتیبانی همزمان فارسی و لاتین، سه روش ادغام و خروجی CSV / Excel / JSON — بدون نصب، بدون ثبت‌نام و بدون ارسال فایل به سرور.</p>
+    <div class="badges">
+      <span class="badge"><svg class="ic" style="width:14px;height:14px" aria-hidden="true"><use href="#i-shield"/></svg> پردازش در مرورگر شما</span>
+      <span class="badge">۱۰۰٪ رایگان</span>
+      <span class="badge">فارسی + لاتین</span>
+      <span class="badge">بدون CDN و وابستگی</span>
+    </div>
+  </section>
+
+  <div id="tool"></div>
+
+  <!-- ═══ گام ۱: افزودن فایل ═══ -->
+  <section class="card" aria-labelledby="t-upload">
+    <div class="card-head">
+      <span class="step-num">۱</span>
+      <h2 id="t-upload">افزودن فایل‌ها</h2>
+      <span class="hint">CSV • TSV • TXT • XLSX — چندتایی</span>
+    </div>
+    <button id="dropzone" class="dropzone" type="button" aria-describedby="dz-hint">
+      <svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg>
+      <strong>فایل‌ها را اینجا بکشید و رها کنید</strong>
+      <span id="dz-hint">یا کلیک کنید تا انتخاب شوند — فرمت قدیمی xls پشتیبانی نمی‌شود</span>
+    </button>
+    <input id="fileInput" type="file" multiple hidden
+      accept=".csv,.tsv,.txt,.xlsx,text/csv,text/plain,text/tab-separated-values,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet">
+    <ul id="fileList" class="file-list" aria-label="فایل‌های افزوده‌شده"></ul>
+    <div style="display:flex;justify-content:flex-end;margin-top:10px">
+      <button id="clearAllBtn" class="btn btn-ghost-danger" type="button" hidden>
+        <svg class="ic" aria-hidden="true"><use href="#i-x"/></svg> پاک‌کردن همه
+      </button>
+    </div>
+    <p class="privacy-note"><svg class="ic" style="width:16px;height:16px" aria-hidden="true"><use href="#i-shield"/></svg>
+      فایل‌های شما به هیچ سروری ارسال نمی‌شوند؛ تمام پردازش‌ها روی دستگاه خودتان انجام می‌شود.</p>
+  </section>
+
+  <!-- ═══ گام ۲: تنظیمات ═══ -->
+  <section class="card" aria-labelledby="t-settings">
+    <div class="card-head">
+      <span class="step-num">۲</span>
+      <h2 id="t-settings">تنظیمات ادغام</h2>
+      <span class="hint">تنظیمات به‌خاطر سپرده می‌شوند</span>
+    </div>
+    <div class="settings-grid">
+      <div class="field">
+        <label for="optMode">روش ادغام</label>
+        <select id="optMode">
+          <option value="smart">زیرهم‌گذاری هوشمند (بر اساس نام ستون)</option>
+          <option value="positional">زیرهم‌گذاری ساده (بر اساس موقعیت ستون)</option>
+          <option value="join">ادغام بر اساس ستون کلید (Join)</option>
+        </select>
+        <p class="desc" id="modeDesc">ستون‌های هم‌نام در فایل‌های مختلف کنار هم قرار می‌گیرند.</p>
+      </div>
+      <div class="field" id="joinKeyWrap" hidden>
+        <label for="optKey">ستون کلید مشترک</label>
+        <select id="optKey"><option value="">ابتدا فایل اضافه کنید</option></select>
+        <p class="desc">ردیف‌های دارای کلید یکسان در یک ردیف ترکیب می‌شوند؛ در تعارض، مقدار فایل بعدی جایگزین می‌شود.</p>
+      </div>
+      <div class="field">
+        <label for="optFormat">فرمت خروجی</label>
+        <select id="optFormat">
+          <option value="csv">CSV (سازگار با اکسل)</option>
+          <option value="xlsx">Excel (xlsx)</option>
+          <option value="tsv">متنی TXT (جداکننده Tab)</option>
+          <option value="json">JSON</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="optDelim">جداکننده فایل‌های متنی</label>
+        <select id="optDelim">
+          <option value="auto">تشخیص خودکار</option>
+          <option value=",">کاما ( , )</option>
+          <option value=";">نقطه‌ویرگول ( ; )</option>
+          <option value="tab">Tab</option>
+          <option value="|">خط عمودی ( | )</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="optEnc">انکودینگ متن</label>
+        <select id="optEnc">
+          <option value="auto">خودکار (UTF-8 / UTF-16 / فارسی قدیمی)</option>
+          <option value="utf8">UTF-8</option>
+          <option value="win1256">Windows-1256 (فارسی قدیمی)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="optSheets">شیت‌های فایل اکسل</label>
+        <select id="optSheets">
+          <option value="first">فقط شیت اول</option>
+          <option value="all">همه شیت‌ها</option>
+        </select>
+      </div>
+    </div>
+    <div class="checks">
+      <label class="check"><input type="checkbox" id="optHeader" checked> ردیف اول هر فایل، عنوان ستون‌ها است</label>
+      <label class="check"><input type="checkbox" id="optSkipEmpty" checked> حذف ردیف‌های خالی</label>
+      <label class="check"><input type="checkbox" id="optTrim"> حذف فاصله‌های اضافی ابتدا/انتهای سلول‌ها</label>
+      <label class="check"><input type="checkbox" id="optDedupe"> حذف ردیف‌های تکراری</label>
+      <label class="check" id="bomWrap"><input type="checkbox" id="optBom" checked> افزودن BOM (نمایش صحیح فارسی در اکسل)</label>
+    </div>
+    <div class="merge-row">
+      <button id="mergeBtn" class="btn btn-primary btn-lg" type="button" disabled>
+        <svg class="ic" aria-hidden="true"><use href="#i-merge"/></svg> ادغام و پیش‌نمایش
+      </button>
+      <p class="merge-hint" id="mergeHint">برای شروع حداقل یک فایل اضافه کنید.</p>
+    </div>
+  </section>
+
+  <!-- ═══ گام ۳: نتیجه ═══ -->
+  <section class="card" id="resultCard" aria-labelledby="t-result" hidden>
+    <div class="card-head">
+      <span class="step-num">۳</span>
+      <h2 id="t-result">نتیجه و پیش‌نمایش</h2>
+    </div>
+    <div class="chips" id="statChips"></div>
+    <div class="warn-box" id="warnBox" hidden></div>
+    <div class="preview-wrap" id="previewWrap" tabindex="0" aria-label="پیش‌نمایش جدول نتیجه">
+      <table class="preview" id="previewTable"><caption class="sr-only">پیش‌نمایش خروجی ادغام</caption></table>
+    </div>
+    <p class="preview-note" id="previewNote"></p>
+    <div class="result-actions">
+      <button id="downloadBtn" class="btn btn-primary" type="button">
+        <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> دانلود خروجی
+      </button>
+      <button id="copyBtn" class="btn" type="button">
+        <svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg> <span id="copyLabel">کپی متن</span>
+      </button>
+      <code class="out-name ltr" id="outName"></code>
+    </div>
+  </section>
+
+  <!-- ═══ راهنما ═══ -->
+  <h2 class="section-title">چطور کار می‌کند؟</h2>
+  <p class="section-sub">ادغام فایل‌ها فقط در سه گام ساده انجام می‌شود.</p>
+  <div class="grid-3">
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-upload"/></svg><h3>۱) فایل‌ها را اضافه کنید</h3><p>فایل‌های CSV، اکسل یا متنی را بکشید و رها کنید؛ ترتیب آن‌ها را با فلش‌ها تنظیم کنید.</p></div>
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-merge"/></svg><h3>۲) روش ادغام را انتخاب کنید</h3><p>زیرهم‌گذاری هوشمند یا ساده، یا ادغام بر اساس ستون کلید؛ سپس فرمت خروجی را تعیین کنید.</p></div>
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><h3>۳) پیش‌نمایش و دانلود</h3><p>نتیجه را در جدول ببینید و خروجی CSV، Excel، TXT یا JSON را دانلود یا کپی کنید.</p></div>
+  </div>
+
+  <!-- ═══ امکانات ═══ -->
+  <h2 class="section-title">امکانات ابزار</h2>
+  <p class="section-sub">ساخته‌شده برای کاربران فارسی‌زبان، با استانداردهای طراحی و امنیت.</p>
+  <div class="grid-3">
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><h3>حریم خصوصی کامل</h3><p>پردازش صددرصد در مرورگر؛ فایل‌ها هرگز آپلود نمی‌شوند و پس از بارگذاری صفحه، آفلاین هم کار می‌کند.</p></div>
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><h3>فارسی و لاتین همزمان</h3><p>شناسایی UTF-8، UTF-16 و Windows-1256؛ نمایش صحیح جهت متن در هر سلول و گزینه BOM برای اکسل.</p></div>
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-merge"/></svg><h3>سه روش ادغام</h3><p>زیرهم‌گذاری هوشمند بر اساس نام ستون، زیرهم‌گذاری ساده، و Join بر اساس ستون کلید مشترک.</p></div>
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><h3>خروجی متنوع</h3><p>CSV سازگار با اکسل، فایل Excel با شیت راست‌به‌چپ و ردیف عنوان فریزشده، TXT و JSON.</p></div>
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg><h3>سریع و مستقل</h3><p>تک‌فایل، بدون CDN، بدون کتابخانه خارجی و بدون نصب؛ موتور اکسل به‌صورت بومی پیاده‌سازی شده است.</p></div>
+    <div class="mini-card"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><h3>رایگان و نامحدود</h3><p>بدون ثبت‌نام، بدون واترمارک و بدون محدودیت تعداد فایل؛ تم و تنظیمات شما به‌خاطر سپرده می‌شود.</p></div>
+  </div>
+
+  <!-- ═══ سؤالات متداول ═══ -->
+  <h2 class="section-title">سؤالات متداول</h2>
+  <p class="section-sub">پاسخ پرسش‌های رایج درباره ادغام آنلاین فایل‌ها.</p>
+  <div class="faq">
+    <details><summary>آیا فایل‌های من به سرور ارسال می‌شوند؟</summary><p>خیر. تمام پردازش‌ها صددرصد در مرورگر خود شما انجام می‌شود و هیچ فایلی به هیچ سروری ارسال نمی‌گردد؛ حتی پس از بارگذاری صفحه می‌توانید اینترنت را قطع کنید.</p></details>
+    <details><summary>چه فرمت‌هایی پشتیبانی می‌شود؟</summary><p>فایل‌های CSV، TSV، TXT و Excel (xlsx). فرمت قدیمی xls پشتیبانی نمی‌شود و باید ابتدا به xlsx یا CSV تبدیل شود. خروجی نیز CSV، Excel، TXT و JSON است.</p></details>
+    <details><summary>تفاوت روش‌های ادغام چیست؟</summary><p>زیرهم‌گذاری هوشمند، ستون‌های هم‌نام را در فایل‌های مختلف تشخیص داده و ردیف‌ها را زیر هم می‌چیند. زیرهم‌گذاری ساده فقط موقعیت ستون‌ها را ملاک قرار می‌دهد. ادغام بر اساس ستون کلید (Join) ردیف‌های دارای کلید مشترک را در یک ردیف ترکیب می‌کند.</p></details>
+    <details><summary>آیا از زبان فارسی پشتیبانی می‌شود؟</summary><p>بله. انکودینگ‌های UTF-8، UTF-16 و Windows-1256 شناسایی می‌شوند، متن فارسی و لاتین به‌صورت همزمان و با جهت صحیح نمایش داده می‌شود و گزینه BOM باعث نمایش صحیح فارسی در اکسل می‌گردد.</p></details>
+    <details><summary>محدودیت حجم فایل چقدر است؟</summary><p>محدودیت سروری وجود ندارد چون پردازش محلی است؛ سقف واقعی، حافظه دستگاه شماست. فایل‌های چند ده مگابایتی معمولاً بدون مشکل پردازش می‌شوند.</p></details>
+    <details><summary>آیا استفاده از این ابزار رایگان است؟</summary><p>بله، کاملاً رایگان، بدون ثبت‌نام و بدون محدودیت تعداد فایل یا ردیف.</p></details>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="power">ساخته‌شده با ❤️ توسط <a href="https://intellsoft.ir" rel="noopener">اینتل‌سافت (IntellSoft)</a><br>
+      برای ابزارهای هوشمند، افزونه‌های حرفه‌ای وردپرس و ووکامرس و راهکارهای نرم‌افزاری از <a href="https://intellsoft.ir" rel="noopener" class="ltr">intellsoft.ir</a> دیدن کنید.</p>
+    <p class="copy">© <span id="year">۲۰۲۶</span> — تمامی حقوق محفوظ است.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><div style="position:fixed;inset:auto 0 0 0;background:#c81e1e;color:#fff;text-align:center;padding:12px">این ابزار برای اجرا به جاوااسکریپت نیاز دارد؛ لطفاً آن را فعال کنید.</div></noscript>
+
+<script>
+'use strict';
+/* ════════════════════════ ابزارهای پایه ════════════════════════ */
+const $=id=>document.getElementById(id);
+const tick=()=>new Promise(r=>setTimeout(r,0));
+const faNum=n=>Number(n).toLocaleString('fa-IR');
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+let toastTimer=null;
+function toast(msg,type){const t=$('toast');t.textContent=msg;t.className='toast show'+(type?' '+type:'');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),4200);}
+function fmtSize(b){if(b<1024)return faNum(b)+' B';if(b<1048576)return (b/1024).toLocaleString('fa-IR',{maximumFractionDigits:1})+' KB';return (b/1048576).toLocaleString('fa-IR',{maximumFractionDigits:1})+' MB';}
+const genHeader=i=>'ستون '+faNum(i+1);
+const norm=s=>String(s).replace(/\u200c/g,' ').replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/\s+/g,' ').trim().toLowerCase();
+const shortName=n=>n.replace(/\.[^.]+$/,'');
+let HAS_DS=false;try{new DecompressionStream('deflate-raw');HAS_DS=true;}catch(e){}
+
+/* ════════════════════════ وضعیت و تنظیمات ════════════════════════ */
+const DEFAULTS={mode:'smart',key:'',header:true,sheets:'first',delim:'auto',enc:'auto',trim:false,skipEmpty:true,dedupe:false,format:'csv',bom:true};
+let opts={...DEFAULTS};
+try{const saved=JSON.parse(localStorage.getItem('intellsoft-merger-options')||'{}');for(const k in DEFAULTS)if(k in saved)opts[k]=saved[k];}catch(e){}
+const persistOpts=()=>{try{localStorage.setItem('intellsoft-merger-options',JSON.stringify(opts));}catch(e){}};
+const state={entries:[],seq:0,result:null,blob:null,text:null,outName:'',parsing:false};
+const validEntries=()=>state.entries.filter(e=>e.status==='ok'&&e.datasets&&e.datasets.length);
+
+/* ════════════════════════ رمزگشایی متن ════════════════════════ */
+function decodeText(buf){
+  const u8=new Uint8Array(buf);
+  if(u8[0]===0xFF&&u8[1]===0xFE)return new TextDecoder('utf-16le').decode(buf);
+  if(u8[0]===0xFE&&u8[1]===0xFF)return new TextDecoder('utf-16be').decode(buf);
+  if(u8[0]===0xEF&&u8[1]===0xBB&&u8[2]===0xBF)return new TextDecoder('utf-8').decode(buf);
+  if(opts.enc==='utf8')return new TextDecoder('utf-8').decode(buf);
+  if(opts.enc==='win1256')return new TextDecoder('windows-1256').decode(buf);
+  try{return new TextDecoder('utf-8',{fatal:true}).decode(buf);}
+  catch(e1){try{return new TextDecoder('windows-1256',{fatal:true}).decode(buf);}catch(e2){return new TextDecoder('utf-8').decode(buf);}}
+}
+
+/* ════════════════════════ پارسر CSV/متنی ════════════════════════ */
+function parseDelimited(text,delim){
+  const rows=[];let row=[],field='',inQ=false;
+  for(let i=0;i<text.length;i++){
+    const ch=text[i];
+    if(inQ){
+      if(ch==='"'){if(text[i+1]==='"'){field+='"';i++;}else inQ=false;}
+      else field+=ch;
+    }else{
+      if(ch==='"'&&field==='')inQ=true;
+      else if(ch===delim){row.push(field);field='';}
+      else if(ch==='\n'){row.push(field);rows.push(row);row=[];field='';}
+      else if(ch==='\r'){if(text[i+1]!=='\n'){row.push(field);rows.push(row);row=[];field='';}}
+      else field+=ch;
+    }
+  }
+  if(field!==''||row.length){row.push(field);rows.push(row);}
+  return rows;
+}
+function countOutside(line,d){let c=0,q=false;for(const ch of line){if(ch==='"')q=!q;else if(ch===d&&!q)c++;}return c;}
+function detectDelimiter(sample){
+  let best=null,bestScore=0;
+  for(const d of [',',';','\t','|']){
+    const lines=sample.split(/\r\n|\r|\n/).filter(l=>l.trim()!=='').slice(0,10);
+    if(!lines.length)continue;
+    const counts=lines.map(l=>countOutside(l,d));
+    if(Math.min(...counts)===0)continue;
+    const avg=counts.reduce((a,b)=>a+b,0)/counts.length;
+    const vr=counts.reduce((a,b)=>a+(b-avg)*(b-avg),0)/counts.length;
+    const score=avg/(1+vr);
+    if(score>bestScore){bestScore=score;best=d;}
+  }
+  return best;
+}
+function parseTextFile(buf,name){
+  let text=decodeText(buf);
+  if(text.charCodeAt(0)===0xFEFF)text=text.slice(1);
+  const ext=(name.split('.').pop()||'').toLowerCase();
+  let delim=null;
+  if(ext==='tsv')delim='\t';
+  else if(opts.delim!=='auto')delim=opts.delim==='tab'?'\t':opts.delim;
+  else delim=detectDelimiter(text.slice(0,65536));
+  let rows;
+  if(delim)rows=parseDelimited(text,delim);
+  else rows=text.split(/\r\n|\r|\n/).map(l=>[l]);
+  if(rows.length&&rows[rows.length-1].length===1&&rows[rows.length-1][0]==='')rows.pop();
+  return {name,rows};
+}
+
+/* ════════════════════════ خواندن ZIP (برای xlsx) ════════════════════════ */
+async function openZip(buf){
+  const dv=new DataView(buf),u8=new Uint8Array(buf),td=new TextDecoder();
+  let eocd=-1;
+  const min=Math.max(0,buf.byteLength-22-65535);
+  for(let i=buf.byteLength-22;i>=min;i--){if(dv.getUint32(i,true)===0x06054b50){eocd=i;break;}}
+  if(eocd<0)throw new Error('ساختار فایل اکسل معتبر نیست (ZIP یافت نشد).');
+  const count=dv.getUint16(eocd+10,true);
+  let ptr=dv.getUint32(eocd+16,true);
+  const files={};
+  for(let n=0;n<count;n++){
+    if(dv.getUint32(ptr,true)!==0x02014b50)throw new Error('ساختار ZIP آسیب‌دیده است.');
+    const method=dv.getUint16(ptr+10,true);
+    const csize=dv.getUint32(ptr+20,true);
+    const nlen=dv.getUint16(ptr+28,true),elen=dv.getUint16(ptr+30,true),clen=dv.getUint16(ptr+32,true);
+    const lo=dv.getUint32(ptr+42,true);
+    const name=td.decode(u8.subarray(ptr+46,ptr+46+nlen));
+    const lnl=dv.getUint16(lo+26,true),lel=dv.getUint16(lo+28,true);
+    const ds=lo+30+lnl+lel;
+    files[name]={method,data:u8.subarray(ds,ds+csize)};
+    ptr+=46+nlen+elen+clen;
+  }
+  return {files,async text(name){
+    const f=files[name];if(!f)return null;
+    if(f.method===0)return td.decode(f.data);
+    if(f.method===8){
+      if(!HAS_DS)throw new Error('مرورگر شما از خواندن اکسل پشتیبانی نمی‌کند؛ مرورگر را به‌روزرسانی کنید یا فایل را CSV کنید.');
+      const stream=new Blob([f.data]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+      return td.decode(await new Response(stream).arrayBuffer());
+    }
+    throw new Error('روش فشرده‌سازی پشتیبانی‌نشده در فایل اکسل.');
+  }};
+}
+
+/* ════════════════════════ پارسر XLSX ════════════════════════ */
+const RELNS='http://schemas.openxmlformats.org/officeDocument/2006/relationships';
+function parseXml(str){
+  const doc=new DOMParser().parseFromString(str,'application/xml');
+  if(doc.getElementsByTagName('parsererror').length)throw new Error('XML فایل اکسل قابل خواندن نیست.');
+  return doc;
+}
+const byLocal=(root,local)=>root.getElementsByTagNameNS('*',local);
+const firstLocal=(root,local)=>byLocal(root,local)[0]||null;
+function excelDate(n){
+  if(!isFinite(n)||n<1||n>2958466)return null;
+  let days=Math.floor(n);const frac=n-days;
+  if(days<61)days+=1;
+  const ms=(days-25569)*86400000+Math.round(frac*86400)*1000;
+  const d=new Date(ms),p=x=>String(x).padStart(2,'0');
+  const date=d.getUTCFullYear()+'-'+p(d.getUTCMonth()+1)+'-'+p(d.getUTCDate());
+  return frac>1e-9?date+' '+p(d.getUTCHours())+':'+p(d.getUTCMinutes())+':'+p(d.getUTCSeconds()):date;
+}
+function parseStyles(xml){
+  if(!xml)return ()=>false;
+  let doc;try{doc=parseXml(xml);}catch(e){return ()=>false;}
+  const custom={};
+  for(const el of byLocal(doc,'numFmt'))custom[+el.getAttribute('numFmtId')]=el.getAttribute('formatCode')||'';
+  const xfs=[];const cx=firstLocal(doc,'cellXfs');
+  if(cx)for(const xf of cx.children)xfs.push(+xf.getAttribute('numFmtId')||0);
+  const builtin=id=>(id>=14&&id<=22)||(id>=27&&id<=36)||(id>=45&&id<=47)||(id>=50&&id<=58);
+  const codeIsDate=code=>{
+    if(!code)return false;
+    const c=code.replace(/"[^"]*"/g,'').replace(/\[[^\]]*\]/g,'').replace(/\\./g,'');
+    return /[ymdhs]/i.test(c)&&code.trim().toLowerCase()!=='general';
+  };
+  return idx=>{const id=xfs[idx]??0;return builtin(id)||codeIsDate(custom[id]);};
+}
+function parseSheet(xml,shared,isDate){
+  const doc=parseXml(xml),out=[];
+  let maxW=0,rIdx=0;
+  for(const row of byLocal(doc,'row')){
+    const ra=parseInt(row.getAttribute('r'),10);
+    const ri=isNaN(ra)?rIdx:ra-1;rIdx=ri+1;
+    const arr=out[ri]||(out[ri]=[]);
+    let ci=0;
+    for(const c of byLocal(row,'c')){
+      const ref=c.getAttribute('r');let idx;
+      if(ref){const m=/^([A-Z]+)/.exec(ref);idx=0;if(m)for(const ch of m[1])idx=idx*26+(ch.charCodeAt(0)-64);idx=Math.max(0,idx-1);}
+      else idx=ci;
+      ci=idx+1;
+      const t=c.getAttribute('t');let val='';
+      if(t==='inlineStr'){for(const el of byLocal(c,'t'))val+=el.textContent;}
+      else{
+        const vEl=firstLocal(c,'v');const raw=vEl?vEl.textContent:'';
+        if(t==='s')val=shared[+raw]??'';
+        else if(t==='b')val=raw==='1'?'TRUE':'FALSE';
+        else if(t==='str'||t==='e')val=raw;
+        else if(raw!==''){
+          const sIdx=+c.getAttribute('s')||0;
+          if(isDate(sIdx)){const d=excelDate(+raw);val=d??raw;}else val=raw;
+        }
+      }
+      arr[idx]=val;if(idx+1>maxW)maxW=idx+1;
+    }
+  }
+  const res=[];
+  for(let i=0;i<out.length;i++){const r=out[i]||[],row=[];for(let j=0;j<maxW;j++)row.push(r[j]??'');res.push(row);}
+  return res;
+}
+async function parseXlsx(buf,label){
+  const zip=await openZip(buf);
+  const wbXml=await zip.text('xl/workbook.xml');
+  if(!wbXml)throw new Error('این فایل ZIP است اما ساختار اکسل (xlsx) ندارد.');
+  const wb=parseXml(wbXml);
+  const rels={};const relsXml=await zip.text('xl/_rels/workbook.xml.rels');
+  if(relsXml)for(const rel of byLocal(parseXml(relsXml),'Relationship'))rels[rel.getAttribute('Id')]=rel.getAttribute('Target')||'';
+  const shared=[];const ssXml=await zip.text('xl/sharedStrings.xml');
+  if(ssXml)for(const si of byLocal(parseXml(ssXml),'si')){let s='';for(const t of byLocal(si,'t'))s+=t.textContent;shared.push(s);}
+  const isDate=parseStyles(await zip.text('xl/styles.xml'));
+  const sheets=[];
+  for(const sh of byLocal(wb,'sheet')){
+    const name=sh.getAttribute('name')||('Sheet'+(sheets.length+1));
+    const rid=sh.getAttributeNS(RELNS,'id')||sh.getAttribute('r:id');
+    const target=(rels[rid]||'').replace(/^\//,'');
+    let path=null;
+    for(const cand of [target,'xl/'+target,'xl/'+target.replace(/^xl\//,'')]){if(cand&&zip.files[cand]){path=cand;break;}}
+    if(path)sheets.push({name,path});
+  }
+  if(!sheets.length)throw new Error('هیچ شیتی در فایل اکسل یافت نشد.');
+  const list=opts.sheets==='all'?sheets:sheets.slice(0,1);
+  const datasets=[];
+  for(const s of list){
+    const rows=parseSheet(await zip.text(s.path),shared,isDate);
+    datasets.push({name:opts.sheets==='all'?label+' — '+s.name:label,rows});
+    await tick();
+  }
+  return datasets;
+}
+
+/* ════════════════════════ نوشتن ZIP + XLSX (بدون کتابخانه) ════════════════════════ */
+const CRC_TABLE=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1);t[n]=c>>>0;}return t;})();
+function crc32(u8){let c=0xFFFFFFFF;for(let i=0;i<u8.length;i++)c=CRC_TABLE[(c^u8[i])&0xFF]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
+function zipStore(files){
+  const enc=new TextEncoder(),parts=[],central=[];let offset=0;
+  const now=new Date();
+  const dosTime=(now.getHours()<<11)|(now.getMinutes()<<5)|(now.getSeconds()>>1);
+  const dosDate=((Math.max(1980,now.getFullYear())-1980)<<9)|((now.getMonth()+1)<<5)|now.getDate();
+  for(const f of files){
+    const nb=enc.encode(f.name),crc=crc32(f.data),size=f.data.length;
+    const lh=new Uint8Array(30+nb.length),lv=new DataView(lh.buffer);
+    lv.setUint32(0,0x04034b50,true);lv.setUint16(4,20,true);lv.setUint16(6,0x0800,true);lv.setUint16(8,0,true);
+    lv.setUint16(10,dosTime,true);lv.setUint16(12,dosDate,true);
+    lv.setUint32(14,crc,true);lv.setUint32(18,size,true);lv.setUint32(22,size,true);
+    lv.setUint16(26,nb.length,true);lv.setUint16(28,0,true);lh.set(nb,30);
+    parts.push(lh,f.data);
+    const ch=new Uint8Array(46+nb.length),cv=new DataView(ch.buffer);
+    cv.setUint32(0,0x02014b50,true);cv.setUint16(4,20,true);cv.setUint16(6,20,true);cv.setUint16(8,0x0800,true);
+    cv.setUint16(10,0,true);cv.setUint16(12,dosTime,true);cv.setUint16(14,dosDate,true);
+    cv.setUint32(16,crc,true);cv.setUint32(20,size,true);cv.setUint32(24,size,true);
+    cv.setUint16(28,nb.length,true);cv.setUint32(42,offset,true);ch.set(nb,46);
+    central.push(ch);
+    offset+=lh.length+size;
+  }
+  const cdSize=central.reduce((a,b)=>a+b.length,0);
+  const eocd=new Uint8Array(22),ev=new DataView(eocd.buffer);
+  ev.setUint32(0,0x06054b50,true);ev.setUint16(8,files.length,true);ev.setUint16(10,files.length,true);
+  ev.setUint32(12,cdSize,true);ev.setUint32(16,offset,true);
+  const out=new Uint8Array(offset+cdSize+22);let p=0;
+  for(const b of parts){out.set(b,p);p+=b.length;}
+  for(const b of central){out.set(b,p);p+=b.length;}
+  out.set(eocd,p);
+  return out;
+}
+function colName(i){let s='';i++;while(i>0){const m=(i-1)%26;s=String.fromCharCode(65+m)+s;i=Math.floor((i-1)/26);}return s;}
+const xmlEsc=s=>String(s).replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+function makeXlsx(result){
+  const rows=result.headers?[result.headers,...result.rows]:result.rows;
+  if(rows.length>1048576)throw new Error('تعداد ردیف‌ها از سقف اکسل (۱٬۰۴۸٬۵۷۶) بیشتر است؛ خروجی CSV بگیرید.');
+  const width=result.allHeaders.length;
+  if(width>16384)throw new Error('تعداد ستون‌ها از سقف اکسل بیشتر است؛ خروجی CSV بگیرید.');
+  const isNum=v=>/^-?(0|[1-9]\d{0,14})(\.\d+)?$/.test(v);
+  const parts=[];
+  parts.push('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView rightToLeft="1" workbookViewId="0">');
+  if(result.headers)parts.push('<pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/>');
+  parts.push('</sheetView></sheetViews><sheetData>');
+  for(let r=0;r<rows.length;r++){
+    const row=rows[r],cells=[];
+    for(let c=0;c<width;c++){
+      let v=String(row[c]??'');
+      if(v==='')continue;
+      if(v.length>32767)v=v.slice(0,32767);
+      const ref=colName(c)+(r+1);
+      if(isNum(v))cells.push('<c r="'+ref+'"><v>'+v+'</v></c>');
+      else cells.push('<c r="'+ref+'" t="inlineStr"><is><t xml:space="preserve">'+xmlEsc(v)+'</t></is></c>');
+    }
+    parts.push('<row r="'+(r+1)+'">'+cells.join('')+'</row>');
+  }
+  parts.push('</sheetData></worksheet>');
+  const enc=new TextEncoder();
+  const files=[
+    {name:'[Content_Types].xml',data:enc.encode('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/></Types>')},
+    {name:'_rels/.rels',data:enc.encode('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>')},
+    {name:'xl/workbook.xml',data:enc.encode('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="ادغام" sheetId="1" r:id="rId1"/></sheets></workbook>')},
+    {name:'xl/_rels/workbook.xml.rels',data:enc.encode('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/></Relationships>')},
+    {name:'xl/worksheets/sheet1.xml',data:enc.encode(parts.join(''))}
+  ];
+  return zipStore(files);
+}
+
+/* ════════════════════════ مدیریت فایل‌ها ════════════════════════ */
+async function parseEntry(e){
+  e.status='parsing';e.error='';renderFiles();updateMergeBtn();
+  await tick();
+  try{
+    const u8=new Uint8Array(e.buf);
+    if(u8[0]===0x50&&u8[1]===0x4B)e.datasets=await parseXlsx(e.buf,e.name);
+    else if(u8[0]===0xD0&&u8[1]===0xCF)throw new Error('فرمت قدیمی XLS پشتیبانی نمی‌شود؛ آن را به XLSX یا CSV تبدیل کنید.');
+    else e.datasets=[parseTextFile(e.buf,e.name)];
+    e.status='ok';
+  }catch(err){e.status='error';e.error=err.message||'خطای ناشناخته در خواندن فایل';e.datasets=null;}
+  renderFiles();refreshKeyOptions();updateMergeBtn();
+}
+async function addFiles(fileList){
+  const arr=Array.from(fileList||[]);if(!arr.length)return;
+  const added=[];
+  for(const f of arr){
+    if(f.size>80*1048576)toast('«'+f.name+'» حجیم است و ممکن است پردازش آن کند باشد.');
+    const e={id:++state.seq,name:f.name,size:f.size,buf:null,status:'waiting',error:'',datasets:null};
+    state.entries.push(e);added.push({e,f});
+  }
+  renderFiles();
+  state.parsing=true;updateMergeBtn();
+  for(const {e,f} of added){
+    try{e.buf=await f.arrayBuffer();await parseEntry(e);}
+    catch(err){e.status='error';e.error='خواندن فایل ممکن نشد.';renderFiles();}
+    await tick();
+  }
+  state.parsing=false;updateMergeBtn();refreshKeyOptions();maybeRemerge();
+}
+function entryMeta(e){
+  if(e.status==='parsing'||e.status==='waiting')return '<span class="spin"></span> در حال پردازش…';
+  if(e.status==='error')return esc(e.error);
+  let rows=0,cols=0;
+  for(const ds of e.datasets){rows+=ds.rows.length;for(const r of ds.rows)if(r.length>cols)cols=r.length;}
+  const base=fmtSize(e.size);
+  if(e.datasets.length>1)return base+' • '+faNum(e.datasets.length)+' شیت • '+faNum(rows)+' ردیف';
+  return base+' • '+faNum(rows)+' ردیف × '+faNum(cols)+' ستون';
+}
+function renderFiles(){
+  const ul=$('fileList');
+  $('clearAllBtn').hidden=!state.entries.length;
+  ul.innerHTML=state.entries.map((e,i)=>{
+    const ext=(e.name.split('.').pop()||'').toUpperCase().slice(0,4);
+    return '<li class="file-item'+(e.status==='error'?' err':'')+'" data-id="'+e.id+'">'
+      +'<span class="f-ic" title="'+esc(ext)+'"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg></span>'
+      +'<span class="f-body"><span class="f-name" dir="auto" title="'+esc(e.name)+'">'+esc(e.name)+'</span>'
+      +'<span class="f-meta">'+entryMeta(e)+'</span></span>'
+      +'<span class="f-actions">'
+      +'<button class="mini-btn" type="button" data-act="up" aria-label="جابه‌جایی به بالا"'+(i===0?' disabled':'')+'><svg class="ic"><use href="#i-up"/></svg></button>'
+      +'<button class="mini-btn" type="button" data-act="down" aria-label="جابه‌جایی به پایین"'+(i===state.entries.length-1?' disabled':'')+'><svg class="ic"><use href="#i-down"/></svg></button>'
+      +'<button class="mini-btn del" type="button" data-act="del" aria-label="حذف '+esc(e.name)+'"><svg class="ic"><use href="#i-x"/></svg></button>'
+      +'</span></li>';
+  }).join('');
+}
+function removeEntry(id){
+  const i=state.entries.findIndex(e=>e.id===id);
+  if(i<0)return;
+  state.entries.splice(i,1);
+  renderFiles();refreshKeyOptions();updateMergeBtn();
+  if(!validEntries().length){state.result=null;$('resultCard').hidden=true;}
+  else maybeRemerge();
+}
+function moveEntry(id,dir){
+  const i=state.entries.findIndex(e=>e.id===id),j=i+dir;
+  if(i<0||j<0||j>=state.entries.length)return;
+  [state.entries[i],state.entries[j]]=[state.entries[j],state.entries[i]];
+  renderFiles();maybeRemerge();
+}
+async function reparseAll(){
+  state.parsing=true;updateMergeBtn();
+  for(const e of state.entries){if(e.buf)await parseEntry(e);await tick();}
+  state.parsing=false;updateMergeBtn();refreshKeyOptions();maybeRemerge();
+}
+
+/* ════════════════════════ منطق ادغام ════════════════════════ */
+function buildTables(){
+  const ts=[];
+  for(const e of state.entries){
+    if(e.status!=='ok'||!e.datasets)continue;
+    for(const ds of e.datasets){
+      let headers=null,body=ds.rows;
+      if(opts.header&&ds.rows.length){headers=ds.rows[0].map(h=>String(h));body=ds.rows.slice(1);}
+      let width=headers?headers.length:0;
+      for(const r of body)if(r.length>width)width=r.length;
+      if(!headers)headers=Array.from({length:width},(_,i)=>genHeader(i));
+      while(headers.length<width)headers.push(genHeader(headers.length));
+      headers=headers.map((h,i)=>String(h).trim()||genHeader(i));
+      ts.push({name:ds.name,headers,rows:body});
+    }
+  }
+  return ts;
+}
+function mergeSmart(ts){
+  const union=[],idx=new Map(),maps=[];
+  for(const t of ts){
+    const seen=new Set(),map=[];
+    t.headers.forEach((h,i)=>{
+      let n=norm(h)||('col'+i),display=h;
+      if(seen.has(n)){let c=2;while(idx.has(n+' #'+c)||seen.has(n+' #'+c))c++;display=h+' ('+faNum(c)+')';n=n+' #'+c;}
+      seen.add(n);
+      if(!idx.has(n)){idx.set(n,union.length);union.push(display);}
+      map[i]=idx.get(n);
+    });
+    maps.push(map);
+  }
+  const rows=[];
+  ts.forEach((t,ti)=>{
+    for(const r of t.rows){
+      const out=new Array(union.length).fill(''),m=maps[ti];
+      for(let i=0;i<r.length;i++){const ci=m[i];if(ci!=null)out[ci]=String(r[i]??'');}
+      rows.push(out);
+    }
+  });
+  return {headers:union,rows,warnings:[]};
+}
+function mergePositional(ts){
+  let width=0;for(const t of ts)if(t.headers.length>width)width=t.headers.length;
+  const headers=ts.length?ts[0].headers.slice():[];
+  while(headers.length<width)headers.push(genHeader(headers.length));
+  const rows=[];
+  for(const t of ts)for(const r of t.rows){
+    const out=new Array(width).fill('');
+    for(let i=0;i<Math.min(r.length,width);i++)out[i]=String(r[i]??'');
+    rows.push(out);
+  }
+  return {headers,rows,warnings:[]};
+}
+function mergeJoin(ts){
+  const warnings=[],keyVal=opts.key;
+  if(!keyVal)throw new Error('لطفاً ستون کلید مشترک را انتخاب کنید.');
+  const usable=[];
+  for(const t of ts){
+    const ki=t.headers.findIndex(h=>norm(h)===keyVal);
+    if(ki<0){warnings.push('«'+t.name+'» ستون کلید ندارد و نادیده گرفته شد.');continue;}
+    usable.push({t,ki});
+  }
+  if(!usable.length)throw new Error('هیچ فایلی ستون کلید انتخاب‌شده را ندارد.');
+  const headers=[usable[0].t.headers[usable[0].ki]];
+  const taken=new Set([keyVal]),maps=[];
+  for(const {t,ki} of usable){
+    const map=new Array(t.headers.length).fill(-1);map[ki]=0;
+    t.headers.forEach((h,i)=>{
+      if(i===ki)return;
+      let n=norm(h)||('col'+i),display=h;
+      if(taken.has(n)){
+        display=h+' — '+shortName(t.name);n=norm(display);
+        let c=2;
+        while(taken.has(n)){display=h+' — '+shortName(t.name)+' ('+faNum(c)+')';n=norm(display);c++;}
+      }
+      taken.add(n);headers.push(display);map[i]=headers.length-1;
+    });
+    maps.push(map);
+  }
+  const rows=[],at=new Map();
+  usable.forEach(({t,ki},ti)=>{
+    const map=maps[ti];
+    for(const r of t.rows){
+      const k=String(r[ki]??'').trim();
+      const fill=out=>{for(let i=0;i<r.length;i++){const ci=map[i];if(ci>0){const v=String(r[i]??'');if(v!=='')out[ci]=v;}}};
+      if(k===''){const out=new Array(headers.length).fill('');fill(out);rows.push(out);continue;}
+      if(at.has(k))fill(rows[at.get(k)]);
+      else{const out=new Array(headers.length).fill('');out[0]=String(r[ki]??'');fill(out);at.set(k,rows.length);rows.push(out);}
+    }
+  });
+  return {headers,rows,warnings};
+}
+function postProcess(rows){
+  let out=rows,removed=0;
+  if(opts.trim)out=out.map(r=>r.map(v=>String(v).trim()));
+  if(opts.skipEmpty)out=out.filter(r=>r.some(v=>String(v).trim()!==''));
+  if(opts.dedupe){
+    const seen=new Set(),dd=[];
+    for(const r of out){const k=r.join('\u0001');if(seen.has(k)){removed++;continue;}seen.add(k);dd.push(r);}
+    out=dd;
+  }
+  return {rows:out,removed};
+}
+
+/* ════════════════════════ ساخت خروجی ════════════════════════ */
+function csvCell(v,d){v=String(v??'');return (v.includes(d)||v.includes('"')||v.includes('\n')||v.includes('\r'))?'"'+v.replace(/"/g,'""')+'"':v;}
+function toDelimited(result,d){
+  const lines=[];
+  if(result.headers)lines.push(result.headers.map(v=>csvCell(v,d)).join(d));
+  for(const r of result.rows)lines.push(r.map(v=>csvCell(v,d)).join(d));
+  let text=lines.join('\r\n');
+  if(opts.bom)text='\uFEFF'+text;
+  return text;
+}
+function toJson(result){
+  const keys=[];const seen=new Set();
+  result.allHeaders.forEach((h,i)=>{
+    let k=opts.header?(h||('column_'+(i+1))):('column_'+(i+1));
+    const base=k;let c=2;
+    while(seen.has(k)){k=base+'_'+c;c++;}
+    seen.add(k);keys.push(k);
+  });
+  const arr=result.rows.map(r=>{const o={};keys.forEach((k,i)=>o[k]=r[i]??'');return o;});
+  return JSON.stringify(arr,null,2);
+}
+function buildOutput(){
+  const r=state.result;
+  const d=new Date(),p=x=>String(x).padStart(2,'0');
+  const stamp=d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+'-'+p(d.getHours())+p(d.getMinutes());
+  state.text=null;
+  if(opts.format==='csv'){state.text=toDelimited(r,',');state.blob=new Blob([state.text],{type:'text/csv;charset=utf-8'});state.outName='merged-'+stamp+'.csv';}
+  else if(opts.format==='tsv'){state.text=toDelimited(r,'\t');state.blob=new Blob([state.text],{type:'text/tab-separated-values;charset=utf-8'});state.outName='merged-'+stamp+'.txt';}
+  else if(opts.format==='json'){state.text=toJson(r);state.blob=new Blob([state.text],{type:'application/json;charset=utf-8'});state.outName='merged-'+stamp+'.json';}
+  else{const bytes=makeXlsx(r);state.blob=new Blob([bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});state.outName='merged-'+stamp+'.xlsx';}
+}
+function doMerge(silent){
+  try{
+    const ts=buildTables();
+    if(!ts.length)throw new Error('فایل معتبری برای ادغام وجود ندارد.');
+    const merged=opts.mode==='join'?mergeJoin(ts):opts.mode==='positional'?mergePositional(ts):mergeSmart(ts);
+    let inputRows=0;for(const t of ts)inputRows+=t.rows.length;
+    const pp=postProcess(merged.rows);
+    state.result={
+      headers:opts.header?merged.headers:null,
+      allHeaders:merged.headers,
+      rows:pp.rows,warnings:merged.warnings,
+      stats:{files:ts.length,inputRows,outputRows:pp.rows.length,cols:merged.headers.length,removed:pp.removed}
+    };
+    buildOutput();renderResult();
+    if(!silent){
+      $('resultCard').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+      toast('ادغام انجام شد ✓','ok');
+    }
+  }catch(err){toast(err.message,'error');}
+}
+function maybeRemerge(){if(state.result&&validEntries().length)doMerge(true);}
+
+/* ════════════════════════ نمایش نتیجه ════════════════════════ */
+function renderResult(){
+  const r=state.result;if(!r)return;
+  $('resultCard').hidden=false;
+  const s=r.stats;
+  let chips='<span class="chip">فایل/شیت: <b>'+faNum(s.files)+'</b></span>'
+    +'<span class="chip">ردیف ورودی: <b>'+faNum(s.inputRows)+'</b></span>'
+    +'<span class="chip">ردیف خروجی: <b>'+faNum(s.outputRows)+'</b></span>'
+    +'<span class="chip">ستون: <b>'+faNum(s.cols)+'</b></span>';
+  if(opts.dedupe)chips+='<span class="chip">تکراری حذف‌شده: <b>'+faNum(s.removed)+'</b></span>';
+  chips+='<span class="chip">حجم خروجی: <b>'+fmtSize(state.blob.size)+'</b></span>';
+  $('statChips').innerHTML=chips;
+  const wb=$('warnBox');
+  if(r.warnings.length){wb.hidden=false;wb.innerHTML='⚠️ هشدارها:<ul>'+r.warnings.map(w=>'<li>'+esc(w)+'</li>').join('')+'</ul>';}
+  else wb.hidden=true;
+  const PREVIEW=50;
+  let html='';
+  if(r.headers)html+='<thead><tr><th class="rownum">#</th>'+r.headers.map(h=>'<th dir="auto">'+esc(h)+'</th>').join('')+'</tr></thead>';
+  html+='<tbody>';
+  const n=Math.min(PREVIEW,r.rows.length);
+  for(let i=0;i<n;i++){
+    html+='<tr><td class="rownum">'+faNum(i+1)+'</td>'+r.rows[i].map(v=>'<td dir="auto" title="'+esc(v)+'">'+esc(v)+'</td>').join('')+'</tr>';
+  }
+  html+='</tbody>';
+  $('previewTable').innerHTML=html;
+  $('previewNote').textContent=r.rows.length>PREVIEW
+    ?'نمایش '+faNum(PREVIEW)+' ردیف اول از '+faNum(r.rows.length)+' ردیف — فایل کامل را دانلود کنید.'
+    :'نمایش کامل '+faNum(r.rows.length)+' ردیف.';
+  $('outName').textContent=state.outName;
+  $('copyBtn').hidden=opts.format==='xlsx';
+}
+function download(){
+  if(!state.blob)return;
+  const url=URL.createObjectURL(state.blob);
+  const a=document.createElement('a');
+  a.href=url;a.download=state.outName;
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+  toast('دانلود آغاز شد ✓','ok');
+}
+async function copyOut(){
+  if(state.text==null)return;
+  try{
+    if(navigator.clipboard&&window.isSecureContext)await navigator.clipboard.writeText(state.text);
+    else{
+      const ta=document.createElement('textarea');
+      ta.value=state.text;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();
+    }
+    $('copyLabel').textContent='کپی شد ✓';
+    setTimeout(()=>$('copyLabel').textContent='کپی متن',2000);
+  }catch(e){toast('کپی ممکن نشد؛ از دانلود استفاده کنید.','error');}
+}
+
+/* ════════════════════════ هماهنگی رابط ════════════════════════ */
+function refreshKeyOptions(){
+  const sel=$('optKey');
+  const ts=buildTables();
+  const seen=new Map();
+  for(const t of ts)for(const h of t.headers){const n=norm(h);if(n&&!seen.has(n))seen.set(n,h);}
+  const prev=opts.key;
+  sel.innerHTML='';
+  if(!seen.size){sel.innerHTML='<option value="">ابتدا فایل اضافه کنید</option>';opts.key='';return;}
+  for(const [n,display] of seen){
+    const o=document.createElement('option');o.value=n;o.textContent=display;sel.appendChild(o);
+  }
+  if(seen.has(prev)){sel.value=prev;}
+  else{opts.key=sel.value;}
+}
+function updateMergeBtn(){
+  const n=validEntries().length;
+  $('mergeBtn').disabled=state.parsing||!n;
+  $('mergeHint').textContent=state.parsing?'در حال پردازش فایل‌ها…'
+    :!n?'برای شروع حداقل یک فایل اضافه کنید.'
+    :n===1?'با یک فایل هم می‌توانید تبدیل فرمت انجام دهید.'
+    :faNum(n)+' فایل آماده ادغام است.';
+}
+function syncVisibility(){
+  $('joinKeyWrap').hidden=opts.mode!=='join';
+  $('bomWrap').hidden=!(opts.format==='csv'||opts.format==='tsv');
+  $('modeDesc').textContent=opts.mode==='smart'?'ستون‌های هم‌نام در فایل‌های مختلف کنار هم قرار می‌گیرند (حتی با ترتیب متفاوت).'
+    :opts.mode==='positional'?'نام ستون‌ها نادیده گرفته می‌شود؛ ستون اول با ستون اول، دوم با دوم و…'
+    :'ردیف‌هایی که مقدار ستون کلید یکسان دارند، در یک ردیف ترکیب می‌شوند (Full Join).';
+}
+function applyOptsToControls(){
+  $('optMode').value=opts.mode;$('optFormat').value=opts.format;$('optDelim').value=opts.delim;
+  $('optEnc').value=opts.enc;$('optSheets').value=opts.sheets;
+  $('optHeader').checked=opts.header;$('optSkipEmpty').checked=opts.skipEmpty;
+  $('optTrim').checked=opts.trim;$('optDedupe').checked=opts.dedupe;$('optBom').checked=opts.bom;
+  syncVisibility();
+}
+
+/* ════════════════════════ رویدادها ════════════════════════ */
+function init(){
+  applyOptsToControls();
+  $('year').textContent=faNum(new Date().getFullYear());
+
+  /* تم */
+  $('themeToggle').addEventListener('click',()=>{
+    const cur=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light';
+    const next=cur==='dark'?'light':'dark';
+    document.documentElement.setAttribute('data-theme',next);
+    try{localStorage.setItem('intellsoft-merger-theme',next);}catch(e){}
+    $('themeToggle').setAttribute('aria-label',next==='dark'?'تغییر به تم روشن':'تغییر به تم تاریک');
+  });
+
+  /* آپلود */
+  const dz=$('dropzone'),fi=$('fileInput');
+  dz.addEventListener('click',()=>fi.click());
+  fi.addEventListener('change',()=>{addFiles(fi.files);fi.value='';});
+  let dragDepth=0;
+  dz.addEventListener('dragenter',e=>{e.preventDefault();dragDepth++;dz.classList.add('drag');});
+  dz.addEventListener('dragover',e=>e.preventDefault());
+  dz.addEventListener('dragleave',e=>{e.preventDefault();if(--dragDepth<=0){dragDepth=0;dz.classList.remove('drag');}});
+  dz.addEventListener('drop',e=>{e.preventDefault();dragDepth=0;dz.classList.remove('drag');addFiles(e.dataTransfer.files);});
+  document.addEventListener('dragover',e=>e.preventDefault());
+  document.addEventListener('drop',e=>e.preventDefault());
+
+  /* لیست فایل‌ها */
+  $('fileList').addEventListener('click',e=>{
+    const btn=e.target.closest('button[data-act]');if(!btn)return;
+    const li=btn.closest('.file-item');const id=+li.dataset.id;
+    if(btn.dataset.act==='del')removeEntry(id);
+    else if(btn.dataset.act==='up')moveEntry(id,-1);
+    else moveEntry(id,1);
+  });
+  $('clearAllBtn').addEventListener('click',()=>{
+    state.entries=[];state.result=null;state.blob=null;state.text=null;
+    $('resultCard').hidden=true;
+    renderFiles();refreshKeyOptions();updateMergeBtn();
+    toast('همه فایل‌ها پاک شدند.');
+  });
+
+  /* تنظیمات */
+  const reparseKeys=new Set(['delim','enc','sheets']);
+  function bind(id,key,isCheck){
+    $(id).addEventListener('change',()=>{
+      opts[key]=isCheck?$(id).checked:$(id).value;
+      persistOpts();syncVisibility();
+      if(reparseKeys.has(key))reparseAll();
+      else{if(key==='header')refreshKeyOptions();maybeRemerge();}
+    });
+  }
+  bind('optMode','mode');bind('optFormat','format');bind('optDelim','delim');
+  bind('optEnc','enc');bind('optSheets','sheets');
+  bind('optHeader','header',true);bind('optSkipEmpty','skipEmpty',true);
+  bind('optTrim','trim',true);bind('optDedupe','dedupe',true);bind('optBom','bom',true);
+  $('optKey').addEventListener('change',()=>{opts.key=$('optKey').value;persistOpts();maybeRemerge();});
+
+  /* ادغام و خروجی */
+  $('mergeBtn').addEventListener('click',()=>doMerge(false));
+  $('downloadBtn').addEventListener('click',download);
+  $('copyBtn').addEventListener('click',copyOut);
+
+  renderFiles();refreshKeyOptions();updateMergeBtn();
+}
+init();
+</script>
+</body>
+</html>
